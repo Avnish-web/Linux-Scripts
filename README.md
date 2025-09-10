@@ -34,10 +34,10 @@
 <td width="50%">
 
 ### ⚡ Quick Links
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming%20Soon-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](#)
-[![Resume](https://img.shields.io/badge/Resume-Download-007ACC?style=for-the-badge&logo=read-the-docs&logoColor=white)](#)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Coming%20Soon-0A0A0A?style=for-the-badge&logo=vercel&logoColor=white)](https://avnish-web.github.io/Avnish-web-portfolio/)
+[![Resume](https://img.shields.io/badge/Resume-Download-007ACC?style=for-the-badge&logo=read-the-docs&logoColor=white)]()
 [![Projects](https://img.shields.io/badge/Projects-GitHub-FFA500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Avnish-web)
-[![Blog](https://img.shields.io/badge/Blog-Coming_Soon-8A2BE2?style=for-the-badge&logo=hashnode&logoColor=white)](#)
+[![Blog](https://img.shields.io/badge/Blog-Coming_Soon-8A2BE2?style=for-the-badge&logo=hashnode&logoColor=white)](https://www.youtube.com/@onesecond869)
 
 </td>
 </tr>
